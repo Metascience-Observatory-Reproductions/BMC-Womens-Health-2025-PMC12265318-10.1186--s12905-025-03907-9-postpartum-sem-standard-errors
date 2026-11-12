@@ -1,0 +1,42 @@
+Row,Model,Relationship,SE_published,SE_generated,SE_diff
+1,Daily,Demographic → Lifestyle,0.101,0.1007810160628372,2.19e-04
+2,Daily,Demographic → Healthy food,0.103,0.1034430298619587,-4.43e-04
+3,Daily,Demographic → Unhealthy food,0.102,0.1016442140171463,3.56e-04
+4,Daily,Demographic → Mental health,0.101,0.10071813092795034,2.82e-04
+5,Daily,Lifestyle → Healthy food,0.099,0.09877847678942248,2.22e-04
+6,Daily,Lifestyle → Unhealthy food,0.102,0.1023343058090665,-3.34e-04
+7,Daily,Lifestyle → BMI,0.099,0.09900139538020308,-1.40e-06
+8,Daily,Lifestyle → Mental health,0.106,0.10626836801251327,-2.68e-04
+9,Daily,Healthy food → BMI,0.107,0.10741860416801646,-4.19e-04
+10,Daily,Healthy food → Mental health,0.098,0.09813506430121244,-1.35e-04
+11,Daily,Unhealthy food → BMI,0.105,0.10466760060932263,3.32e-04
+12,Daily,Unhealthy food → Mental health,0.1,0.10046231871604647,-4.62e-04
+13,Daily,BMI → Mental health,0.101,0.10108871297750291,-8.87e-05
+14,Weekly,Demographic → Lifestyle,0.107,0.10680954621268257,1.90e-04
+15,Weekly,Demographic → Healthy food,0.093,0.09313657693116618,-1.37e-04
+16,Weekly,Demographic → Unhealthy food,0.093,0.09339406879522465,-3.94e-04
+17,Weekly,Demographic → Mental health,0.092,0.09232349435904522,-3.23e-04
+18,Weekly,Lifestyle → Healthy food,0.105,0.105321917528767,-3.22e-04
+19,Weekly,Lifestyle → BMI,0.104,0.1044505080151976,-4.51e-04
+20,Weekly,Lifestyle → Mental health,0.106,0.1059201943719491,7.98e-05
+21,Weekly,Healthy food → BMI,0.108,0.10765789347572421,3.42e-04
+22,Weekly,Healthy food → Mental health,0.105,0.10478653702746757,2.13e-04
+23,Weekly,Unhealthy food → BMI,0.099,0.0993836697960469,-3.84e-04
+24,Weekly,Unhealthy food → Mental health,0.104,0.10448846682058328,-4.88e-04
+25,Weekly,BMI → Mental health,0.094,0.09389239081390292,1.08e-04
+26,Rarely,Demographic → Lifestyle,0.102,0.10223873634124038,-2.39e-04
+27,Rarely,Demographic → Healthy food,0.094,0.09429365259854475,-2.94e-04
+28,Rarely,Lifestyle → Unhealthy food,0.107,0.10711470267279334,-1.15e-04
+29,Rarely,Lifestyle → Mental health,0.1,0.10034957314800115,-3.50e-04
+30,Rarely,Healthy food → BMI,0.099,0.09863459103984838,3.65e-04
+31,Rarely,Healthy food → Mental health,0.096,0.09623288979367403,-2.33e-04
+32,Rarely,Unhealthy food → BMI,0.104,0.10438773903094746,-3.88e-04
+33,Rarely,Unhealthy food → Mental health,0.099,0.09929840531546477,-2.98e-04
+34,Rarely,BMI → Mental health,0.101,0.10109494318189838,-9.49e-05
+35,Never Use,Lifestyle → Unhealthy food,0.092,0.09230063680698168,-3.01e-04
+36,Never Use,Lifestyle → Mental health,0.102,0.10188216795321403,1.18e-04
+37,Never Use,Healthy food → BMI,0.102,0.10179353156355875,2.06e-04
+38,Never Use,Healthy food → Mental health,0.102,0.10187094394999612,1.29e-04
+39,Never Use,Unhealthy food → BMI,0.107,0.10709996925623398,-1.00e-04
+40,Never Use,Unhealthy food → Mental health,0.103,0.10290912478565573,9.09e-05
+41,Never Use,BMI → Mental health,0.098,0.09775212640918057,2.48e-04

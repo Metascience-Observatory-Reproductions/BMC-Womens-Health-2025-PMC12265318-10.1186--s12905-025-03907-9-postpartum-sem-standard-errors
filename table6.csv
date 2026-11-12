@@ -1,0 +1,42 @@
+Row,Relationship,Model,SE,Lower bound,Upper bound
+1,Demographic → Lifestyle,Daily,0.101,0.21,0.61
+2,Demographic → Healthy food,Daily,0.103,0.09,0.49
+3,Demographic → Unhealthy food,Daily,0.102,-0.01,0.39
+4,Demographic → Mental health,Daily,0.101,0.12,0.52
+5,Lifestyle → Healthy food,Daily,0.099,0.16,0.54
+6,Lifestyle → Unhealthy food,Daily,0.102,0.03,0.43
+7,Lifestyle → BMI,Daily,0.099,-0.42,-0.04
+8,Lifestyle → Mental health,Daily,0.106,0.42,0.84
+9,Healthy food → BMI,Daily,0.107,-0.03,0.39
+10,Healthy food → Mental health,Daily,0.098,0.26,0.64
+11,Unhealthy food → BMI,Daily,0.105,-0.02,0.40
+12,Unhealthy food → Mental health,Daily,0.1,-0.41,-0.01
+13,BMI → Mental health,Daily,0.101,-0.64,-0.24
+14,Demographic → Lifestyle,Weekly,0.107,0.14,0.56
+15,Demographic → Healthy food,Weekly,0.093,0.09,0.45
+16,Demographic → Unhealthy food,Weekly,0.093,-0.02,0.34
+17,Demographic → Mental health,Weekly,0.092,0.03,0.39
+18,Lifestyle → Healthy food,Weekly,0.105,0.11,0.53
+19,Lifestyle → BMI,Weekly,0.104,-0.36,0.04
+20,Lifestyle → Mental health,Weekly,0.106,0.42,0.84
+21,Healthy food → BMI,Weekly,0.108,0.01,0.43
+22,Healthy food → Mental health,Weekly,0.105,0.18,0.60
+23,Unhealthy food → BMI,Weekly,0.099,0.04,0.42
+24,Unhealthy food → Mental health,Weekly,0.104,-0.42,-0.02
+25,BMI → Mental health,Weekly,0.094,-0.57,-0.21
+26,Demographic → Lifestyle,Rarely,0.102,-0.03,0.37
+27,Demographic → Healthy food,Rarely,0.094,-0.02,0.34
+28,Lifestyle → Unhealthy food,Rarely,0.107,-0.40,0.02
+29,Lifestyle → Mental health,Rarely,0.1,0.36,0.76
+30,Healthy food → BMI,Rarely,0.099,-0.01,0.38
+31,Healthy food → Mental health,Rarely,0.096,0.13,0.51
+32,Unhealthy food → BMI,Rarely,0.104,0.26,0.66
+33,Unhealthy food → Mental health,Rarely,0.099,-0.50,-0.12
+34,BMI → Mental health,Rarely,0.101,-0.86,-0.46
+35,Lifestyle → Unhealthy food,Never Use,0.092,-0.44,-0.08
+36,Lifestyle → Mental health,Never Use,0.102,0.23,0.63
+37,Healthy food → BMI,Never Use,0.102,-0.02,0.38
+38,Healthy food → Mental health,Never Use,0.102,0.03,0.43
+39,Unhealthy food → BMI,Never Use,0.107,0.46,0.88
+40,Unhealthy food → Mental health,Never Use,0.103,-0.72,-0.32
+41,BMI → Mental health,Never Use,0.098,-0.87,-0.49

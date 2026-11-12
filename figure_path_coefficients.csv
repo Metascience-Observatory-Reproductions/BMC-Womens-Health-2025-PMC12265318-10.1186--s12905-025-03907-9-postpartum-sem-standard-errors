@@ -1,0 +1,57 @@
+Figure,Model,Relationship,Coefficient,Arrow
+Fig. 3,Daily,Demographic → Lifestyle,0.41,solid
+Fig. 3,Daily,Demographic → Healthy food,0.29,solid
+Fig. 3,Daily,Demographic → Unhealthy food,0.19,solid
+Fig. 3,Daily,Demographic → Mental health,0.32,solid
+Fig. 3,Daily,Demographic → BMI,,dashed
+Fig. 3,Daily,Lifestyle → Healthy food,0.35,solid
+Fig. 3,Daily,Lifestyle → Unhealthy food,0.23,solid
+Fig. 3,Daily,Lifestyle → BMI,-0.23,solid
+Fig. 3,Daily,Lifestyle → Mental health,0.63,solid
+Fig. 3,Daily,Healthy food → BMI,0.18,solid
+Fig. 3,Daily,Healthy food → Mental health,0.45,solid
+Fig. 3,Daily,Unhealthy food → BMI,0.19,solid
+Fig. 3,Daily,Unhealthy food → Mental health,-0.21,solid
+Fig. 3,Daily,BMI → Mental health,-0.44,solid
+Fig. 4,Weekly,Demographic → Lifestyle,0.35,solid
+Fig. 4,Weekly,Demographic → Healthy food,0.27,solid
+Fig. 4,Weekly,Demographic → Unhealthy food,0.16,solid
+Fig. 4,Weekly,Demographic → Mental health,0.21,solid
+Fig. 4,Weekly,Demographic → BMI,,dashed
+Fig. 4,Weekly,Lifestyle → Healthy food,0.32,solid
+Fig. 4,Weekly,Lifestyle → Unhealthy food,-0.06,dashed
+Fig. 4,Weekly,Lifestyle → BMI,-0.16,solid
+Fig. 4,Weekly,Lifestyle → Mental health,0.67,solid
+Fig. 4,Weekly,Healthy food → BMI,0.22,solid
+Fig. 4,Weekly,Healthy food → Mental health,0.39,solid
+Fig. 4,Weekly,Unhealthy food → BMI,0.23,solid
+Fig. 4,Weekly,Unhealthy food → Mental health,-0.22,solid
+Fig. 4,Weekly,BMI → Mental health,-0.39,solid
+Fig. 5,Rarely,Demographic → Lifestyle,0.17,solid
+Fig. 5,Rarely,Demographic → Healthy food,0.16,solid
+Fig. 5,Rarely,Demographic → Unhealthy food,,dashed
+Fig. 5,Rarely,Demographic → Mental health,,dashed
+Fig. 5,Rarely,Demographic → BMI,,dashed
+Fig. 5,Rarely,Lifestyle → Healthy food,,dashed
+Fig. 5,Rarely,Lifestyle → Unhealthy food,-0.19,solid
+Fig. 5,Rarely,Lifestyle → BMI,,dashed
+Fig. 5,Rarely,Lifestyle → Mental health,0.56,solid
+Fig. 5,Rarely,Healthy food → BMI,0.19,solid
+Fig. 5,Rarely,Healthy food → Mental health,0.32,solid
+Fig. 5,Rarely,Unhealthy food → BMI,0.46,solid
+Fig. 5,Rarely,Unhealthy food → Mental health,-0.31,solid
+Fig. 5,Rarely,BMI → Mental health,-0.66,solid
+Fig. 6,Never Use,Demographic → Lifestyle,,dashed
+Fig. 6,Never Use,Demographic → Healthy food,,dashed
+Fig. 6,Never Use,Demographic → Unhealthy food,,dashed
+Fig. 6,Never Use,Demographic → Mental health,,dashed
+Fig. 6,Never Use,Demographic → BMI,,dashed
+Fig. 6,Never Use,Lifestyle → Healthy food,,dashed
+Fig. 6,Never Use,Lifestyle → Unhealthy food,-0.26,solid
+Fig. 6,Never Use,Lifestyle → BMI,,dashed
+Fig. 6,Never Use,Lifestyle → Mental health,0.43,solid
+Fig. 6,Never Use,Healthy food → BMI,0.18,solid
+Fig. 6,Never Use,Healthy food → Mental health,0.23,solid
+Fig. 6,Never Use,Unhealthy food → BMI,0.67,solid
+Fig. 6,Never Use,Unhealthy food → Mental health,-0.52,solid
+Fig. 6,Never Use,BMI → Mental health,-0.68,solid
